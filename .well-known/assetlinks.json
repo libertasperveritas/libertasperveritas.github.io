@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.libertasperveritas.milkyway",
+      "sha256_cert_fingerprints": [
+        "18:35:B5:3D:BB:8A:6C:83:62:CC:E4:34:E7:19:C2:27:E0:23:62:CD:54:82:23:D0:ED:51:AE:26:06:42:6E:B1"
+      ]
+    }
+  }
+]
